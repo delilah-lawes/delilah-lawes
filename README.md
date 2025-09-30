@@ -47,10 +47,7 @@ My dissertation explored **data privacy in FemTech**, using **static and dynamic
 ## 🏆 Highlights & Achievements
 - 🎓 **First-Class Honours** in Computer Science (72.63% / 4.0 GPA)
 - 📜 Dissertation: *An Investigation of Privacy and Data Handling in FemTech Applications*
-- 🥇 Competitor in **BAE Systems CTF Hackathon 2023**
-- 🖥 Developed a **full-stack Django web app** with automated CI/CD pipelines
-- ✨ Designed a sustainability-focused mobile app concept with full UI/UX in Figma
-
+  
 ---
 
 ## 🌐 Let's Connect!
